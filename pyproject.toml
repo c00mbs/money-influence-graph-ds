@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "money-influence-graph-ds"
+version = "0.1.0"
+description = "Lobbying/campaign money graph data science: entity resolution, graph centrality/communities, TF-IDF NLP, evidence grading, and a cited agent planner over fictional labelled filings. Correlation is not corruption."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Stephanie Coombs" }]
+keywords = ["data-science", "graph", "nlp", "tf-idf", "ai-agents", "entity-resolution", "pagerank"]
+dependencies = []
+
+[project.scripts]
+money-influence-graph = "money_influence_graph.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/c00mbs/money-influence-graph-ds"
+
+[tool.setuptools.packages.find]
+where = ["src"]

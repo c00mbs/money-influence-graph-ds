@@ -1,0 +1,4 @@
+# Locked dependency set for money-influence-graph-ds 0.1.0
+# Runtime: Python >=3.10 standard library only (zero third-party packages).
+# Nothing to pin; this lockfile records that fact explicitly so a future
+# dependency addition is a visible, reviewable change.

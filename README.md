@@ -191,6 +191,17 @@ intent/refusal accuracy, citation rate, anomaly recall and false-flag
 rate — all deterministic, all printed as stable JSON, all asserted with
 floors in the test suite and run in CI.
 
+## Retrieval evaluation
+
+`retrieval_eval.py` grades the TF-IDF filing index itself -- the layer
+that decides what evidence an agent may cite: ranking metrics
+(Recall@k, Precision@k, MRR, nDCG@k) over labelled queries, relevance
+triples (query, relevant filing, distractor filing) with win/tie/loss,
+margins and an explicit failure list, plus hard-negative mining (the
+top-ranked non-relevant filing becomes the distractor to re-check after
+any tokeniser/stemmer/IDF change). Unknown doc ids score 0.0, never
+crash. Filings here are fictional; metrics grade retrieval mechanics.
+
 ## Repository layout
 
 ```

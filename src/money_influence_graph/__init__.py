@@ -20,11 +20,16 @@ from .agent import AgentAnswer, MoneyGraphAgent
 from .data import Filing, generate_filings
 from .entities import pair_similarity, resolve_entities
 from .graph import MoneyGraph, build_graph
+from .retrieval_eval import (RelevanceTriple, evaluate_index,
+                             evaluate_triples, hard_negatives,
+                             ranking_metrics)
 from .tfidf import TfidfIndex
 
 __version__ = "0.1.0"
 __all__ = [
     "AgentAnswer", "Filing", "MoneyGraph", "MoneyGraphAgent",
     "TfidfIndex", "build_graph", "generate_filings",
-    "pair_similarity", "resolve_entities",
+    "pair_similarity", "resolve_entities", "RelevanceTriple",
+    "evaluate_index", "evaluate_triples", "hard_negatives",
+    "ranking_metrics",
 ]

@@ -29,8 +29,9 @@ PYTHONPATH=src python -m money_influence_graph.evaluate
 - Add tests for new behaviour in `tests/`, importing the real package.
 - Update `docs/methodology.md` / `docs/results.md` when methods or
   measured numbers change, and keep the honest-limits sections honest.
-- Keep thresholds/parameters in `config.json` and in sync with code
-  defaults.
+- Keep thresholds/parameters in `config.example.json` (copy to
+  `config.json` for local overrides; it is git-ignored) and in sync
+  with code defaults.
 - Small, focused pull requests with a clear description of what
   changed and how it was verified.
 

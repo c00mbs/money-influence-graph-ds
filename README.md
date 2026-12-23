@@ -223,7 +223,7 @@ docs/             methodology, results, ethics & limits
 notebooks/        executed walkthrough with real outputs
 data/             fictional filings as JSON
 scripts/          dataset export + eval runner helpers
-config.json       every threshold/parameter, in one place
+config.example.json  every threshold/parameter, in one place (copy to config.json to override)
 ```
 
 ## Tests & CI

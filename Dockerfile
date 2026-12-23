@@ -4,7 +4,7 @@ WORKDIR /app
 COPY pyproject.toml README.md ./
 COPY src ./src
 COPY tests ./tests
-COPY config.json ./
+COPY config.example.json ./
 
 RUN pip install --no-cache-dir . && useradd --create-home appuser
 USER appuser

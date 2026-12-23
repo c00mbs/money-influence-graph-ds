@@ -6,3 +6,6 @@ dist/
 .venv/
 .pytest_cache/
 .ipynb_checkpoints/
+config.json
+.env
+.env.*

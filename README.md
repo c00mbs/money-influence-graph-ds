@@ -255,4 +255,4 @@ smoke-tests both a cited answer and a corruption-claim refusal.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Built by Stephanie Coombs.
+Proprietary — versions released on or before December 23, 2026 were MIT-licensed (copies lawfully obtained remain under MIT); all later versions, builds, and add-ons are proprietary. See [LICENSE](LICENSE). Built by Stephanie Coombs.
